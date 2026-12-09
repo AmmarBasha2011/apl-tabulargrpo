@@ -1,20 +1,20 @@
 {
-  "name": "tabulargrpo",
-  "package": "tabulargrpo",
-  "version": "1.0.0",
-  "title": "مكتبة tabulargrpo — مكتبة tabulargrpo للغة APL للغة APL",
-  "description": "مكتبة tabulargrpo للغة APL. كلمات عربية للغة APL تلف حزمة tabulargrpo.",
-  "entry": "tabulargrpo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tabulargrpo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tabulargrpo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tabulargrpo"
+ "name": "tabulargrpo",
+ "package": "tabulargrpo",
+ "version": "1.0.0",
+ "title": "مكتبة tabulargrpo للغة APL",
+ "description": "مكتبة tabulargrpo للغة APL. كلمات عربية للغة APL تلف حزمة tabulargrpo.",
+ "entry": "tabulargrpo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tabulargrpo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tabulargrpo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tabulargrpo"
 }
