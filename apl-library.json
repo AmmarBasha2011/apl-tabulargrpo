@@ -3,7 +3,7 @@
  "package": "tabulargrpo",
  "version": "1.0.0",
  "title": "مكتبة tabulargrpo للغة APL",
- "description": "مكتبة tabulargrpo للغة APL. كلمات عربية للغة APL تلف حزمة tabulargrpo.",
+ "description": "تصنيف البيانات الجدولية بنماذج محوّلات بأسماء عربية: الاستدلال والتقييم.",
  "entry": "tabulargrpo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
